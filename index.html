@@ -2060,9 +2060,31 @@ body,.layout,.grid,.columns,.side-col,.right-col,.left-col,.sidebar,.container,.
 .weapon-stamp-card:hover .cb { border-color:#d6a800 !important; transform:none !important; }
 .weapon-stamp-card.active .cb { background:#ffcc00 !important; border-color:#fff0a6 !important; animation:cbSelectedGoldGlow 2.2s ease-in-out infinite !important; }
 .weapon-stamp-card.active .cb::after { content:"✔"; }
-@media (max-width:1000px) { .weapon-stamp-card { flex-basis:calc((100% - 40px) / 5); } }
-@media (max-width:760px) { .weapon-stamp-card { flex-basis:calc((100% - 20px) / 3); } .weapon-stamp-card img { height:105px; } }
-@media (max-width:480px) { .weapon-stamp-card { flex-basis:calc((100% - 10px) / 2); } .weapon-stamp-card img { height:100px; } }
+@media (max-width:1000px) {
+  .weapon-stamp-card { flex-basis:calc((100% - 40px) / 5); }
+}
+@media (max-width:760px) {
+  .weapon-stamp-card { flex-basis:calc((100% - 40px) / 5); }
+  .weapon-stamp-card img { height:72px; }
+  .weapon-stamp-card .hero-name-label {
+    min-height:54px;
+    padding:4px 2px;
+    font-size:9px;
+    line-height:1.15;
+    overflow-wrap:anywhere;
+  }
+}
+@media (max-width:480px) {
+  .weapon-stamps-grid { gap:6px; }
+  .weapon-stamp-card { flex-basis:calc((100% - 24px) / 5); }
+  .weapon-stamp-card img { height:64px; }
+  .weapon-stamp-card .hero-name-label {
+    min-height:50px;
+    padding:3px 2px;
+    font-size:8px;
+    line-height:1.1;
+  }
+}
 
 
 
