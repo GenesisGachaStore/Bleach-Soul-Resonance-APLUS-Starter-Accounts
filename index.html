@@ -2332,7 +2332,7 @@ body,.layout,.grid,.columns,.side-col,.right-col,.left-col,.sidebar,.container,.
       if (imaFilter) {
         const bazaProvjerenih = NALOZI.filter(x => PROVJERENI_NALOZI.has(x.naziv) && !OBRISANE_SLIKE.has(x.naziv));
         const br = trenutniRezultati.filter(x => !OBRISANE_SLIKE.has(x.naziv)).length;
-        status.innerHTML = `<span>Showing ${br} of ${bazaProvjerenih.length} verified accounts</span> <button class="reset-btn" onclick="ponistiFilter()">✕ Clear Filter</button>`;
+        status.innerHTML = `<span>Showing ${br} of ${bazaProvjerenih.length} accounts</span> <button class="reset-btn" onclick="ponistiFilter()">✕ Clear Filter</button>`;
       } else {
         status.innerHTML = `<span>Showing all ${ukupnoAktivnih} accounts</span>`;
       }
@@ -2471,7 +2471,7 @@ body,.layout,.grid,.columns,.side-col,.right-col,.left-col,.sidebar,.container,.
       });
 
       if (imaFilter) {
-        status.innerHTML = `<span>Showing ${trenutniRezultati.length} of ${provjereniNalozi.length} verified accounts</span> <button class="reset-btn" onclick="ponistiFilter()">✕ Clear Filter</button>`;
+        status.innerHTML = `<span>Showing ${trenutniRezultati.length} of ${provjereniNalozi.length} accounts</span> <button class="reset-btn" onclick="ponistiFilter()">✕ Clear Filter</button>`;
       } else {
         status.innerHTML = `<span>Showing all ${dostupniNalozi.length} accounts</span>`;
       }
